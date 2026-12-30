@@ -39,6 +39,8 @@ A 10 × 10 inch print fits. Filling a square with this image discards half the o
 
 Run the checks with `python3 -B -m unittest -v`.
 
-## Related tool
+## Related tools
 
 I also built the [free RatioHarbor print size calculator](https://ratioharbor.elated-dog-3643.chatgpt.site/print-size-calculator?utm_source=github) for comparing common paper sizes and checking alternatives with white margins. I’m developing a separate Mac app to crop and package sets for buyers. The app is still in testing and is not for sale.
+
+Already have small photos? The [free 4×6 photo layout tool](https://ratioharbor.elated-dog-3643.chatgpt.site/4x6-photo-layout?utm_source=github&utm_campaign=sheets) arranges up to four 2×3 prints on one 1200 × 1800 JPEG. Photos stay in your browser. Set the gap to 0.1 inch to see why only two fit. [Watch the 24-second example](https://www.youtube.com/shorts/H5bvvXxOsqc).
